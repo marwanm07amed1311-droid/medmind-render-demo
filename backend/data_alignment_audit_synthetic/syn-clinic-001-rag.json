@@ -1,0 +1,47 @@
+[
+  {
+    "point_id": "bda489ba-5102-54d0-aee1-c2facba87b0c",
+    "tenant_id": "syn-clinic-001",
+    "category": "clinic_info",
+    "title": "About this synthetic clinic",
+    "source_url": "https://kb.example.invalid/syn-clinic-001/clinic_info",
+    "chunk_id": "syn-clinic-001:clinic_info:clinic_info_doc:chunk-001",
+    "content": "This fictional clinic exists only for automated tests. It has no real address, staff or patients. (1)"
+  },
+  {
+    "point_id": "65f0ba5a-3bc6-5bca-a984-afb37265e944",
+    "tenant_id": "syn-clinic-001",
+    "category": "clinic_info",
+    "title": "About this synthetic clinic",
+    "source_url": "https://kb.example.invalid/syn-clinic-001/clinic_info",
+    "chunk_id": "syn-clinic-001:clinic_info:clinic_info_doc:chunk-002",
+    "content": "This fictional clinic exists only for automated tests. It has no real address, staff or patients. (2)"
+  },
+  {
+    "point_id": "87de6160-b396-5c2a-a4e9-6e9044762173",
+    "tenant_id": "syn-clinic-001",
+    "category": "services",
+    "title": "Synthetic services overview",
+    "source_url": "https://kb.example.invalid/syn-clinic-001/services",
+    "chunk_id": "syn-clinic-001:services:services_doc:chunk-001",
+    "content": "This fictional text describes how a demo clinic might list its services. No real service or price is described. (1)"
+  },
+  {
+    "point_id": "badd40b1-4a70-5097-8366-15967b64946a",
+    "tenant_id": "syn-clinic-001",
+    "category": "services",
+    "title": "Synthetic services overview",
+    "source_url": "https://kb.example.invalid/syn-clinic-001/services",
+    "chunk_id": "syn-clinic-001:services:services_doc:chunk-002",
+    "content": "This fictional text describes how a demo clinic might list its services. No real service or price is described. (2)"
+  },
+  {
+    "point_id": "a31c5b69-86a3-5a92-9c54-9dfe4fa11418",
+    "tenant_id": "syn-clinic-001",
+    "category": "services",
+    "title": "Synthetic services overview",
+    "source_url": "https://kb.example.invalid/syn-clinic-001/services",
+    "chunk_id": "syn-clinic-001:services:services_doc:chunk-003",
+    "content": "This fictional text describes how a demo clinic might list its services. No real service or price is described. (3)"
+  }
+]

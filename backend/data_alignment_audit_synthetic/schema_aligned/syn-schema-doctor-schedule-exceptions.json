@@ -1,0 +1,30 @@
+[
+  {
+    "id": "3d9f5cc5-d65b-5886-b0b8-3ca0dd9de283",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "doctor_id": "9cf1cf60-39a2-543d-b11e-01a9538daa78",
+    "branch_id": "231baeb9-678e-5ed7-bee4-8bfeea884f79",
+    "exception_date": "2030-01-14",
+    "exception_type": "unavailable",
+    "start_time": null,
+    "end_time": null,
+    "reason": "Fictional day off",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "0facfd65-cdd6-5f79-84aa-69270050ba7a",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "doctor_id": "9cf1cf60-39a2-543d-b11e-01a9538daa78",
+    "branch_id": "86f8a424-1713-547a-bd22-fbbee40b1763",
+    "exception_date": "2030-01-15",
+    "exception_type": "custom_hours",
+    "start_time": "12:00:00",
+    "end_time": "14:00:00",
+    "reason": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  }
+]

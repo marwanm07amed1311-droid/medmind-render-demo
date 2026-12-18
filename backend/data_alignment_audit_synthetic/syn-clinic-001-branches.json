@@ -1,0 +1,30 @@
+[
+  {
+    "id": "f73f9ac6-d2b7-5afa-a892-01687a3ad0fa",
+    "provider_id": "a2094509-8b86-58c2-af5a-a991a4ac536f",
+    "code": "SYNC-01",
+    "name_ar": "فرع تجريبي 1 - clinic",
+    "name_en": "Synthetic Branch 1 (clinic)",
+    "address_ar": "عنوان تجريبي 1",
+    "address_en": "1 Sample Lane, Synthville",
+    "governorate": "Synthia",
+    "timezone": "Africa/Cairo",
+    "phone": "+2000000000101",
+    "whatsapp": null,
+    "is_active": true
+  },
+  {
+    "id": "496cb9c2-9374-565d-b3f9-a6c09727be2d",
+    "provider_id": "a2094509-8b86-58c2-af5a-a991a4ac536f",
+    "code": "SYNC-02",
+    "name_ar": "فرع تجريبي 2 - clinic",
+    "name_en": "Synthetic Branch 2 (clinic)",
+    "address_ar": "عنوان تجريبي 2",
+    "address_en": "2 Sample Lane, Synthville",
+    "governorate": "Synthia",
+    "timezone": "Africa/Cairo",
+    "phone": "+2000000000102",
+    "whatsapp": null,
+    "is_active": true
+  }
+]

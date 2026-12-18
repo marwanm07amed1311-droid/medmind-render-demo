@@ -1,0 +1,167 @@
+[
+  {
+    "id": "e0581db0-1366-5bb8-9a9a-9a5ea46a88d5",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "doctor_id": "9cf1cf60-39a2-543d-b11e-01a9538daa78",
+    "service_id": "7162998d-c877-555c-9a53-5dbc89a93324",
+    "fee_override": null,
+    "duration_override_minutes": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "ec86ac71-ea9f-5a64-bd52-adad29dacc7c",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "doctor_id": "9cf1cf60-39a2-543d-b11e-01a9538daa78",
+    "service_id": "3bd4744b-c8da-55e0-8e10-90f9f4ed3012",
+    "fee_override": null,
+    "duration_override_minutes": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "8c625e7f-255c-58fe-a5d8-598412be24ca",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "doctor_id": "71c17cab-373a-51c3-819e-d92a4110838f",
+    "service_id": "7162998d-c877-555c-9a53-5dbc89a93324",
+    "fee_override": null,
+    "duration_override_minutes": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "45dafa2b-94b9-5c52-85b8-3177c8ac71ec",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "doctor_id": "71c17cab-373a-51c3-819e-d92a4110838f",
+    "service_id": "6713672e-fb58-5d9b-8995-d6205e2dc6ab",
+    "fee_override": null,
+    "duration_override_minutes": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "5d34b2e4-e116-54eb-a9c2-cfbd780e60a1",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "doctor_id": "d0b01316-b337-5410-a6ba-c9f87abd5b49",
+    "service_id": "7162998d-c877-555c-9a53-5dbc89a93324",
+    "fee_override": null,
+    "duration_override_minutes": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "4e29091d-2cd1-56ee-a260-3678ed6baf8e",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "97b6a712-7e48-52d7-b87b-7178cbd4e9bf",
+    "service_id": "a70a8847-0e55-5f0e-9402-a8e0db85816c",
+    "fee_override": null,
+    "duration_override_minutes": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "286f7a85-608a-534b-bd73-890648e1c8e3",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "97b6a712-7e48-52d7-b87b-7178cbd4e9bf",
+    "service_id": "ff684345-284f-556c-ba30-8aef876059f6",
+    "fee_override": null,
+    "duration_override_minutes": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "3a836e25-19b7-5808-a7d7-19deec96df07",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "4ef2c8a0-ec90-50dd-a3a9-e8f5cccb4091",
+    "service_id": "0746e5c5-25d3-56a5-ae08-3604fc0f6a44",
+    "fee_override": null,
+    "duration_override_minutes": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "054b207c-46c5-5966-abeb-da92ba340416",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "4ef2c8a0-ec90-50dd-a3a9-e8f5cccb4091",
+    "service_id": "ff684345-284f-556c-ba30-8aef876059f6",
+    "fee_override": null,
+    "duration_override_minutes": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "92daa60c-e316-5494-ab8e-3fa443d526e0",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "922d6d39-91cd-5f3a-bb66-8eabf6b9712a",
+    "service_id": "fc4862f0-bbc3-5e7f-8920-84416401fb0c",
+    "fee_override": null,
+    "duration_override_minutes": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "91c7a03c-12c8-59cf-bd52-8978ceff3125",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "922d6d39-91cd-5f3a-bb66-8eabf6b9712a",
+    "service_id": "7a8a81e8-44d1-5cdd-a611-ecae47a8ff61",
+    "fee_override": null,
+    "duration_override_minutes": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "f20c1d82-046b-50d2-9dcf-219423ae9574",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "2de51038-eb6a-5758-b4fa-2fcfe2106005",
+    "service_id": "fc4862f0-bbc3-5e7f-8920-84416401fb0c",
+    "fee_override": null,
+    "duration_override_minutes": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "26a91e05-698e-57da-863b-f3c0e60cfb76",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "a341b4db-2d3a-5fda-a1c8-00da67182f91",
+    "service_id": "fc4862f0-bbc3-5e7f-8920-84416401fb0c",
+    "fee_override": null,
+    "duration_override_minutes": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "a2db0457-c2df-5235-a562-e0add5012c78",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "aced8c7a-4f61-5844-9e6b-a31ee0d5150a",
+    "service_id": "a70a8847-0e55-5f0e-9402-a8e0db85816c",
+    "fee_override": null,
+    "duration_override_minutes": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "5d39ac2a-1671-5b0f-afbc-214df346d927",
+    "provider_id": "cc4a6f48-1b4c-585e-ba78-a94c4c092ece",
+    "doctor_id": "02e4c3f3-db9f-534f-9f24-6701faeb1705",
+    "service_id": "5cb22a36-0afa-5b10-b0f6-64d6076de0d8",
+    "fee_override": null,
+    "duration_override_minutes": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  }
+]

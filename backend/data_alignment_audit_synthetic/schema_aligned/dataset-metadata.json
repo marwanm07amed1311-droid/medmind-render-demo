@@ -1,0 +1,115 @@
+{
+  "dataset_id": "DS-SYNTHETIC-SCHEMA",
+  "classification": "synthetic_test_data",
+  "fictional": true,
+  "notice": "Entirely fictional test data. Not a real provider, doctor, patient, address or contact. Must never enter an operational database.",
+  "generator": "Backend/data_alignment_audit_synthetic/generate_synthetic.py",
+  "seed": 20261104,
+  "schema_source": "Backend/app/models, read as static definitions. No database was opened.",
+  "schema_revision": "g1b7d4c9e2a8",
+  "reference_week_start": "2030-01-07",
+  "row_counts": {
+    "providers": 5,
+    "branches": 12,
+    "specialties": 7,
+    "departments": 4,
+    "department_specialties": 4,
+    "services": 18,
+    "service_specialties": 10,
+    "doctors": 10,
+    "doctor_branches": 13,
+    "doctor_services": 15,
+    "doctor_working_hours": 37,
+    "doctor_schedule_exceptions": 2,
+    "doctor_availability_slots": 111,
+    "patients": 3,
+    "patient_provider_profiles": 9,
+    "patient_branch_profiles": 9,
+    "appointments": 9,
+    "appointment_status_history": 15
+  },
+  "content_sha256": "9dc06f9b26c72a3a86b4e507b1e7798a8d3ef189a4b0569c3dc6d99261c74cce",
+  "geography": {
+    "note": "Governorate names are public geography. Addresses, coordinates at this precision and all providers are invented. Coordinates are rounded and identify no building.",
+    "supported_by_schema": [
+      "governorate"
+    ],
+    "free_text_only": [
+      "city",
+      "district",
+      "neighborhood"
+    ],
+    "governorates": [
+      {
+        "name_en": "Cairo",
+        "name_ar": "القاهرة"
+      },
+      {
+        "name_en": "Alexandria",
+        "name_ar": "الإسكندرية"
+      },
+      {
+        "name_en": "Aswan",
+        "name_ar": "أسوان"
+      },
+      {
+        "name_en": "Giza",
+        "name_ar": "الجيزة"
+      },
+      {
+        "name_en": "Dakahlia",
+        "name_ar": "الدقهلية"
+      },
+      {
+        "name_en": "Sohag",
+        "name_ar": "سوهاج"
+      },
+      {
+        "name_en": "Qalyubia",
+        "name_ar": "القليوبية"
+      },
+      {
+        "name_en": "Port Said",
+        "name_ar": "بورسعيد"
+      },
+      {
+        "name_en": "Minya",
+        "name_ar": "المنيا"
+      },
+      {
+        "name_en": "Luxor",
+        "name_ar": "الأقصر"
+      },
+      {
+        "name_en": "Red Sea",
+        "name_ar": "البحر الأحمر"
+      }
+    ]
+  },
+  "schema_gaps": [
+    {
+      "topic": "branch_services",
+      "finding": "No service-to-branch table. For doctors, availability is derived through doctor_services and doctor_branches. A lab test cannot be limited to a branch: any active diagnostic service is bookable at any active branch of the lab."
+    },
+    {
+      "topic": "doctor_departments",
+      "finding": "No doctor-to-department link. A doctor relates to a department only through a shared specialty."
+    },
+    {
+      "topic": "lab_slot_services",
+      "finding": "Slots have no service column, so a slot cannot be limited to particular tests."
+    },
+    {
+      "topic": "branch_closures",
+      "finding": "doctor_schedule_exceptions requires a doctor, so a lab or branch closure cannot be recorded."
+    },
+    {
+      "topic": "geography",
+      "finding": "branches.governorate is the only location column. City, district and neighborhood exist only as free text in the address, and governorate search is an exact text match in one language."
+    },
+    {
+      "topic": "provider_type_rule",
+      "finding": "A doctorless schedule, slot or appointment is limited to labs in application code. No database constraint enforces it."
+    }
+  ]
+}

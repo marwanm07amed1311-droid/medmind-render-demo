@@ -1,0 +1,16 @@
+[
+  {
+    "id": "85501fb6-d39c-5b73-95b0-6e3fd677dac4",
+    "provider_id": "a2094509-8b86-58c2-af5a-a991a4ac536f",
+    "code": "SYNC-SVC-01",
+    "name_ar": "خدمة تجريبية 1",
+    "name_en": "Synthetic service 1",
+    "service_type": "consultation",
+    "duration_minutes": 30,
+    "price": null,
+    "requires_preparation": false,
+    "preparation_instructions_ar": null,
+    "preparation_instructions_en": null,
+    "is_active": true
+  }
+]

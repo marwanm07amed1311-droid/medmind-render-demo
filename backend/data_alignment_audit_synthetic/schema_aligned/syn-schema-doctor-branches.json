@@ -1,0 +1,132 @@
+[
+  {
+    "id": "6012613f-8fc3-5022-8d86-fc9b9a19bd71",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "doctor_id": "9cf1cf60-39a2-543d-b11e-01a9538daa78",
+    "branch_id": "231baeb9-678e-5ed7-bee4-8bfeea884f79",
+    "is_primary": true,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "5eaf1070-e9e3-57bc-ad0e-4ba1a34053cf",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "doctor_id": "9cf1cf60-39a2-543d-b11e-01a9538daa78",
+    "branch_id": "86f8a424-1713-547a-bd22-fbbee40b1763",
+    "is_primary": false,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "b8c34ef8-9aea-592a-8df3-f2f57d47b9a8",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "doctor_id": "9cf1cf60-39a2-543d-b11e-01a9538daa78",
+    "branch_id": "1eea751c-1423-558b-9e47-55671d0216d6",
+    "is_primary": false,
+    "is_active": false,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "ce56b00d-81a5-558d-a91c-40b7b8f8a571",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "doctor_id": "71c17cab-373a-51c3-819e-d92a4110838f",
+    "branch_id": "86f8a424-1713-547a-bd22-fbbee40b1763",
+    "is_primary": true,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "2c5128f6-397d-5378-94c8-925e707c436d",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "doctor_id": "d0b01316-b337-5410-a6ba-c9f87abd5b49",
+    "branch_id": "231baeb9-678e-5ed7-bee4-8bfeea884f79",
+    "is_primary": true,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "8f0799c3-e929-5911-809e-5b0ecaa348b4",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "97b6a712-7e48-52d7-b87b-7178cbd4e9bf",
+    "branch_id": "f1f72beb-583f-591d-9c71-a104702b8b06",
+    "is_primary": true,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "7ffd6373-9eba-578a-bd2d-9783f027012c",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "97b6a712-7e48-52d7-b87b-7178cbd4e9bf",
+    "branch_id": "4adb8978-4089-5d9b-85f6-4112ee7f47d8",
+    "is_primary": false,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "ad33d1f3-bbe7-5122-bc32-1c3081336809",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "4ef2c8a0-ec90-50dd-a3a9-e8f5cccb4091",
+    "branch_id": "f1f72beb-583f-591d-9c71-a104702b8b06",
+    "is_primary": true,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "0895d0bf-da87-5a58-9fba-8abd7456f1a4",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "922d6d39-91cd-5f3a-bb66-8eabf6b9712a",
+    "branch_id": "4adb8978-4089-5d9b-85f6-4112ee7f47d8",
+    "is_primary": true,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "4d48f1fe-bbda-56a0-9001-dbfef66f0583",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "2de51038-eb6a-5758-b4fa-2fcfe2106005",
+    "branch_id": "4adb8978-4089-5d9b-85f6-4112ee7f47d8",
+    "is_primary": true,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "2f5ba743-ff0a-5bff-b77f-78f6fd1d22db",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "a341b4db-2d3a-5fda-a1c8-00da67182f91",
+    "branch_id": "f1f72beb-583f-591d-9c71-a104702b8b06",
+    "is_primary": true,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "5440b68d-29f9-5456-9f44-94d66ce89d62",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "doctor_id": "aced8c7a-4f61-5844-9e6b-a31ee0d5150a",
+    "branch_id": "877181c7-4508-51ac-9adb-c8d37f804727",
+    "is_primary": true,
+    "is_active": false,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "4a5aef62-60dd-518d-819d-5307b35222ef",
+    "provider_id": "cc4a6f48-1b4c-585e-ba78-a94c4c092ece",
+    "doctor_id": "02e4c3f3-db9f-534f-9f24-6701faeb1705",
+    "branch_id": "3f393bf7-438f-5298-b371-354dc9f5ef5a",
+    "is_primary": true,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  }
+]

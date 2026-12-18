@@ -1,0 +1,17 @@
+[
+  {
+    "id": "db891b05-817b-5d9e-ad15-d8c679756adc",
+    "tenant_key": "syn-lab-001",
+    "name": "Fictiva Demo Lab",
+    "slug": "syn-lab-001-demo",
+    "org_type": "diagnostic_lab",
+    "verification_status": "verified",
+    "default_language": "ar",
+    "timezone": "Africa/Cairo",
+    "currency_code": "EGP",
+    "phone": "+2000000000300",
+    "email": "contact@syn-lab-001.example.invalid",
+    "address": "300 Placeholder Road, Synthville",
+    "is_active": true
+  }
+]

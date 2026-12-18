@@ -1,0 +1,110 @@
+[
+  {
+    "id": "f24e3b70-ca11-5cb0-b4e1-79c9368f0126",
+    "patient_id": "95117b98-ac9c-5363-a605-2eab3d1c4f44",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "medical_record_number": "SYN-PMRN-1000",
+    "preferred_channel": "voice",
+    "consent_status": "granted",
+    "consent_timestamp": "2026-01-05T08:00:00+00:00",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "7fcb47a6-5823-581a-ad14-694ba6163dd3",
+    "patient_id": "c97d5045-4fd7-5d17-a317-c2748b38a731",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "medical_record_number": "SYN-PMRN-1001",
+    "preferred_channel": "web",
+    "consent_status": "pending",
+    "consent_timestamp": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "eb8a41d7-8c0f-5e4d-b01c-c902b64bf218",
+    "patient_id": "7f1c08e8-42ff-5fc3-9325-abb06ba3da65",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "medical_record_number": "SYN-PMRN-1002",
+    "preferred_channel": "whatsapp",
+    "consent_status": "granted",
+    "consent_timestamp": "2026-01-05T08:00:00+00:00",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "b6e5f9e4-e681-51f7-be14-abe0ee800756",
+    "patient_id": "95117b98-ac9c-5363-a605-2eab3d1c4f44",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "medical_record_number": "SYN-PMRN-2000",
+    "preferred_channel": "voice",
+    "consent_status": "granted",
+    "consent_timestamp": "2026-01-05T08:00:00+00:00",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "62c20f7a-f3c3-548f-b6d7-4c7254e7e4dc",
+    "patient_id": "c97d5045-4fd7-5d17-a317-c2748b38a731",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "medical_record_number": "SYN-PMRN-2001",
+    "preferred_channel": "web",
+    "consent_status": "pending",
+    "consent_timestamp": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "4b8b4a18-d0aa-52ee-bcfb-ffc572fb2a28",
+    "patient_id": "7f1c08e8-42ff-5fc3-9325-abb06ba3da65",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "medical_record_number": "SYN-PMRN-2002",
+    "preferred_channel": "whatsapp",
+    "consent_status": "granted",
+    "consent_timestamp": "2026-01-05T08:00:00+00:00",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "c447ef20-3bf3-576e-a3e7-0482a89c4176",
+    "patient_id": "95117b98-ac9c-5363-a605-2eab3d1c4f44",
+    "provider_id": "de20cb6b-718c-55f0-95b2-cf5b78889b40",
+    "medical_record_number": "SYN-PMRN-3000",
+    "preferred_channel": "voice",
+    "consent_status": "granted",
+    "consent_timestamp": "2026-01-05T08:00:00+00:00",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "02d26656-36a0-5906-a442-f065d0e78a75",
+    "patient_id": "c97d5045-4fd7-5d17-a317-c2748b38a731",
+    "provider_id": "de20cb6b-718c-55f0-95b2-cf5b78889b40",
+    "medical_record_number": "SYN-PMRN-3001",
+    "preferred_channel": "web",
+    "consent_status": "pending",
+    "consent_timestamp": null,
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "8344add0-26be-52b2-8539-271aaa0b9281",
+    "patient_id": "7f1c08e8-42ff-5fc3-9325-abb06ba3da65",
+    "provider_id": "de20cb6b-718c-55f0-95b2-cf5b78889b40",
+    "medical_record_number": "SYN-PMRN-3002",
+    "preferred_channel": "whatsapp",
+    "consent_status": "granted",
+    "consent_timestamp": "2026-01-05T08:00:00+00:00",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  }
+]

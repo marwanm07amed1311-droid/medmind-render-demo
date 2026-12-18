@@ -1,0 +1,14 @@
+# Never ship these into the image.
+frontend/node_modules
+frontend/dist
+backend/__pycache__
+backend/**/__pycache__
+backend/.venv
+backend/.env
+backend/medmind.db
+backend/*.db
+backend/frontend_dist
+backend/.pytest_cache
+backend/tests
+**/*.pyc
+**/.DS_Store

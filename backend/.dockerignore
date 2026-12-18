@@ -1,0 +1,30 @@
+﻿# Everything is excluded except what Dockerfile.backend copies, so a new folder
+# stays out of the build until someone deliberately allows it.
+*
+!requirements-prod.txt
+!agent/
+!app/
+!rag/
+!mcp_server/
+!knowledge_base/
+!migrations/
+
+# Never in the build, even inside an allowed folder. Later rules win, so these
+# must stay below the allow list.
+data/diagnostics/
+Database
+Database file.sql
+**/*.bak
+**/*.sql
+**/*.bacpac
+**/*.dmp
+**/*.dump
+**/*.db
+**/*.sqlite
+**/*.sqlite-wal
+**/*.sqlite-shm
+**/*.sqlite3
+**/.env
+**/.env.*
+**/__pycache__/
+**/*.pyc

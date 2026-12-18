@@ -1,0 +1,30 @@
+[
+  {
+    "id": "532babf6-cc45-5936-bc4b-56beb6af56e2",
+    "provider_id": "f2bff4cd-d0ba-5626-b88e-c54bb9d83a6f",
+    "code": "SYNH-01",
+    "name_ar": "فرع تجريبي 1 - hospital",
+    "name_en": "Synthetic Branch 1 (hospital)",
+    "address_ar": "عنوان تجريبي 1",
+    "address_en": "1 Sample Lane, Synthville",
+    "governorate": "Synthia",
+    "timezone": "Africa/Cairo",
+    "phone": "+2000000000201",
+    "whatsapp": "+2000000000251",
+    "is_active": true
+  },
+  {
+    "id": "92353dcc-a4cc-5853-8d67-b87c2eaf6179",
+    "provider_id": "f2bff4cd-d0ba-5626-b88e-c54bb9d83a6f",
+    "code": "SYNH-02",
+    "name_ar": "فرع تجريبي 2 - hospital",
+    "name_en": "Synthetic Branch 2 (hospital)",
+    "address_ar": "عنوان تجريبي 2",
+    "address_en": "2 Sample Lane, Synthville",
+    "governorate": "Synthia",
+    "timezone": "Africa/Cairo",
+    "phone": "+2000000000202",
+    "whatsapp": "+2000000000252",
+    "is_active": true
+  }
+]

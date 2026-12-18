@@ -1,0 +1,17 @@
+[
+  {
+    "id": "a2094509-8b86-58c2-af5a-a991a4ac536f",
+    "tenant_key": "syn-clinic-001",
+    "name": "Fictiva Demo Clinic",
+    "slug": "syn-clinic-001-demo",
+    "org_type": "clinic",
+    "verification_status": "verified",
+    "default_language": "ar",
+    "timezone": "Africa/Cairo",
+    "currency_code": "EGP",
+    "phone": "+2000000000100",
+    "email": "contact@syn-clinic-001.example.invalid",
+    "address": "100 Placeholder Road, Synthville",
+    "is_active": true
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "5997d6d0-7001-52f7-b22f-a744dbef1c19",
+    "provider_id": "db891b05-817b-5d9e-ad15-d8c679756adc",
+    "code": "SYNL-01",
+    "name_ar": "فرع تجريبي 1 - lab",
+    "name_en": "Synthetic Branch 1 (lab)",
+    "address_ar": "عنوان تجريبي 1",
+    "address_en": "1 Sample Lane, Synthville",
+    "governorate": "Synthia",
+    "timezone": "Africa/Cairo",
+    "phone": "+2000000000301",
+    "whatsapp": "+2000000000351",
+    "is_active": true
+  },
+  {
+    "id": "a17f1985-8900-5e7c-993d-dd2a3ce6b51f",
+    "provider_id": "db891b05-817b-5d9e-ad15-d8c679756adc",
+    "code": "SYNL-02",
+    "name_ar": "فرع تجريبي 2 - lab",
+    "name_en": "Synthetic Branch 2 (lab)",
+    "address_ar": "عنوان تجريبي 2",
+    "address_en": "2 Sample Lane, Synthville",
+    "governorate": "Synthia",
+    "timezone": "Africa/Cairo",
+    "phone": "+2000000000302",
+    "whatsapp": "+2000000000352",
+    "is_active": true
+  }
+]

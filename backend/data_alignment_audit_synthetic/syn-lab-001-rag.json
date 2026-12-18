@@ -1,0 +1,47 @@
+[
+  {
+    "point_id": "3103a76b-51c7-5e2d-b3ba-6a05dc213f77",
+    "tenant_id": "syn-lab-001",
+    "category": "lab_info",
+    "title": "About this synthetic lab",
+    "source_url": "https://kb.example.invalid/syn-lab-001/lab_info",
+    "chunk_id": "syn-lab-001:lab_info:lab_info_doc:chunk-001",
+    "content": "This fictional laboratory exists only for automated tests. It has no real address, staff or patients. (1)"
+  },
+  {
+    "point_id": "0d5e5a0b-d8a6-5839-b972-4a64ad19e125",
+    "tenant_id": "syn-lab-001",
+    "category": "lab_info",
+    "title": "About this synthetic lab",
+    "source_url": "https://kb.example.invalid/syn-lab-001/lab_info",
+    "chunk_id": "syn-lab-001:lab_info:lab_info_doc:chunk-002",
+    "content": "This fictional laboratory exists only for automated tests. It has no real address, staff or patients. (2)"
+  },
+  {
+    "point_id": "5c415930-63c9-564f-bc01-05c67e2295e0",
+    "tenant_id": "syn-lab-001",
+    "category": "test_instructions",
+    "title": "معلومات تجريبية",
+    "source_url": "https://kb.example.invalid/syn-lab-001/test_instructions",
+    "chunk_id": "syn-lab-001:test_instructions:test_instructions_doc:chunk-001",
+    "content": "هذا نص تجريبي خيالي لاختبارات الاسترجاع فقط، ولا يتضمن أي إرشادات طبية حقيقية. (1)"
+  },
+  {
+    "point_id": "92d2d3fc-b240-58b2-bc60-3a8a3f2dfc27",
+    "tenant_id": "syn-lab-001",
+    "category": "test_instructions",
+    "title": "معلومات تجريبية",
+    "source_url": "https://kb.example.invalid/syn-lab-001/test_instructions",
+    "chunk_id": "syn-lab-001:test_instructions:test_instructions_doc:chunk-002",
+    "content": "هذا نص تجريبي خيالي لاختبارات الاسترجاع فقط، ولا يتضمن أي إرشادات طبية حقيقية. (2)"
+  },
+  {
+    "point_id": "2775bc87-8c81-51ac-8e54-1b020fae395b",
+    "tenant_id": "syn-lab-001",
+    "category": "home_sampling",
+    "title": "Synthetic home visit notes",
+    "source_url": "https://kb.example.invalid/syn-lab-001/home_sampling",
+    "chunk_id": "syn-lab-001:home_sampling:home_sampling_doc:chunk-001",
+    "content": "This fictional text is a placeholder for retrieval tests. No real home service is offered. (1)"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "6c8d303e-6cb2-5865-b0a5-ef4a9d0f818c",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "branch_id": null,
+    "code": "SYN2-DEPT-1",
+    "name_ar": "قسم تجريبي 1",
+    "name_en": "Synthetic Unit 1",
+    "description_ar": null,
+    "description_en": "Fictional unit 1",
+    "phone": "+2000000010271",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00",
+    "updated_at": "2026-01-05T08:00:00"
+  },
+  {
+    "id": "44c8262a-c41f-5830-8d63-d08f06792b48",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "branch_id": "f1f72beb-583f-591d-9c71-a104702b8b06",
+    "code": "SYN2-DEPT-2",
+    "name_ar": "قسم تجريبي 2",
+    "name_en": "Synthetic Unit 2",
+    "description_ar": null,
+    "description_en": null,
+    "phone": "+2000000010272",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00",
+    "updated_at": "2026-01-05T08:00:00"
+  },
+  {
+    "id": "0a47081e-db5a-5c52-b78f-b617999bb25a",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "branch_id": "4adb8978-4089-5d9b-85f6-4112ee7f47d8",
+    "code": "SYN2-DEPT-3",
+    "name_ar": "قسم تجريبي 3",
+    "name_en": "Synthetic Unit 3",
+    "description_ar": null,
+    "description_en": "Fictional unit 3",
+    "phone": "+2000000010273",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00",
+    "updated_at": "2026-01-05T08:00:00"
+  },
+  {
+    "id": "c2de065c-b74f-54c2-bf12-be38aac8a3ac",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "branch_id": "877181c7-4508-51ac-9adb-c8d37f804727",
+    "code": "SYN2-DEPT-4",
+    "name_ar": "قسم تجريبي 4",
+    "name_en": "Synthetic Unit 4",
+    "description_ar": null,
+    "description_en": null,
+    "phone": "+2000000010274",
+    "is_active": false,
+    "created_at": "2026-01-05T08:00:00",
+    "updated_at": "2026-01-05T08:00:00"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "10b77109-6523-52bf-a928-3c6fc81bc694",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "service_id": "7162998d-c877-555c-9a53-5dbc89a93324",
+    "specialty_id": "c4926cf9-ba6e-588b-82e8-267474b2b1c6",
+    "created_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "30aeedb5-1a4d-5498-8bae-69c06df3718a",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "service_id": "3bd4744b-c8da-55e0-8e10-90f9f4ed3012",
+    "specialty_id": "1cbd4c3d-c573-5ea7-a611-bb7cc56c51e4",
+    "created_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "f69ee9ef-abef-508e-b787-7ad81001f5f6",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "service_id": "6713672e-fb58-5d9b-8995-d6205e2dc6ab",
+    "specialty_id": "c4926cf9-ba6e-588b-82e8-267474b2b1c6",
+    "created_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "dd02fc63-e1ba-59bb-8d83-0d28c9a38b4d",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "service_id": "4cd72d73-2066-5739-ae68-8105b0dc48d9",
+    "specialty_id": "1cbd4c3d-c573-5ea7-a611-bb7cc56c51e4",
+    "created_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "49553783-b72f-5a78-8890-28a3cc989a0c",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "service_id": "a70a8847-0e55-5f0e-9402-a8e0db85816c",
+    "specialty_id": "0907ded5-f981-5a40-88b0-4908dd791ada",
+    "created_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "972f1380-8aa0-5c55-9351-1b55624d0de7",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "service_id": "0746e5c5-25d3-56a5-ae08-3604fc0f6a44",
+    "specialty_id": "0b4f32a5-a9bc-5809-a9ca-e3f9a39b5896",
+    "created_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "0deed97b-dd10-5eeb-ba9f-8c32db9b3e6b",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "service_id": "fc4862f0-bbc3-5e7f-8920-84416401fb0c",
+    "specialty_id": "bb8dd299-c3f6-5ab9-b892-cb76176f73bf",
+    "created_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "55add691-4f27-5a71-b7e8-76af11b06c64",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "service_id": "ff684345-284f-556c-ba30-8aef876059f6",
+    "specialty_id": "b0778caa-dbca-52f5-a20f-706c766b1074",
+    "created_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "fb48ec37-c2d9-56ac-bddb-882c23e407aa",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "service_id": "7a8a81e8-44d1-5cdd-a611-ecae47a8ff61",
+    "specialty_id": "0907ded5-f981-5a40-88b0-4908dd791ada",
+    "created_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "ea639489-97d2-5ab5-8e08-281c67d73d56",
+    "provider_id": "cc4a6f48-1b4c-585e-ba78-a94c4c092ece",
+    "service_id": "5cb22a36-0afa-5b10-b0f6-64d6076de0d8",
+    "specialty_id": "2b7007dc-357e-5b4e-9dee-1bff4a086118",
+    "created_at": "2026-01-05T08:00:00+00:00"
+  }
+]

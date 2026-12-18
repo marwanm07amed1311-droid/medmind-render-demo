@@ -1,0 +1,47 @@
+[
+  {
+    "point_id": "7b8116fa-c626-530d-9ec0-0101996ec54a",
+    "tenant_id": "syn-hospital-001",
+    "category": "hospital_info",
+    "title": "About this synthetic hospital",
+    "source_url": "https://kb.example.invalid/syn-hospital-001/hospital_info",
+    "chunk_id": "syn-hospital-001:hospital_info:hospital_info_doc:chunk-001",
+    "content": "This fictional hospital exists only for automated tests. It has no real address, staff or patients. (1)"
+  },
+  {
+    "point_id": "c8837a8f-b238-5def-ab99-1c5ffbe8ff3c",
+    "tenant_id": "syn-hospital-001",
+    "category": "hospital_info",
+    "title": "About this synthetic hospital",
+    "source_url": "https://kb.example.invalid/syn-hospital-001/hospital_info",
+    "chunk_id": "syn-hospital-001:hospital_info:hospital_info_doc:chunk-002",
+    "content": "This fictional hospital exists only for automated tests. It has no real address, staff or patients. (2)"
+  },
+  {
+    "point_id": "a695328d-38f3-59e6-bb13-fbb371656a9d",
+    "tenant_id": "syn-hospital-001",
+    "category": "policies",
+    "title": "Synthetic visiting policy",
+    "source_url": "https://kb.example.invalid/syn-hospital-001/policies",
+    "chunk_id": "syn-hospital-001:policies:policies_doc:chunk-001",
+    "content": "This fictional policy text is a placeholder for retrieval tests. It is not guidance from any real organization. (1)"
+  },
+  {
+    "point_id": "b23db591-f2d5-5144-9ad7-8a43a2bcdf63",
+    "tenant_id": "syn-hospital-001",
+    "category": "policies",
+    "title": "Synthetic visiting policy",
+    "source_url": "https://kb.example.invalid/syn-hospital-001/policies",
+    "chunk_id": "syn-hospital-001:policies:policies_doc:chunk-002",
+    "content": "This fictional policy text is a placeholder for retrieval tests. It is not guidance from any real organization. (2)"
+  },
+  {
+    "point_id": "a36f1ccf-6005-5307-9f59-3a6a5dc47249",
+    "tenant_id": "syn-hospital-001",
+    "category": "policies",
+    "title": "Synthetic visiting policy",
+    "source_url": "https://kb.example.invalid/syn-hospital-001/policies",
+    "chunk_id": "syn-hospital-001:policies:policies_doc:chunk-003",
+    "content": "This fictional policy text is a placeholder for retrieval tests. It is not guidance from any real organization. (3)"
+  }
+]

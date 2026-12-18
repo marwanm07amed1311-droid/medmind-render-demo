@@ -1,0 +1,62 @@
+[
+  {
+    "id": "5719e7b1-6bb4-50c3-83ec-064b514136b8",
+    "provider_id": "f2bff4cd-d0ba-5626-b88e-c54bb9d83a6f",
+    "code": "SYN-SPEC-A-HOSPITAL",
+    "name_ar": "تخصص تجريبي أ",
+    "name_en": "Synthetic Specialty A",
+    "description_ar": "وصف تجريبي: تخصص تجريبي أ",
+    "description_en": "Fictional description of Synthetic Specialty A",
+    "is_active": true
+  },
+  {
+    "id": "37214e4a-caa9-5bca-ada4-cce5825084d7",
+    "provider_id": "f2bff4cd-d0ba-5626-b88e-c54bb9d83a6f",
+    "code": "SYN-SPEC-B-HOSPITAL",
+    "name_ar": "تخصص تجريبي ب",
+    "name_en": "Synthetic Specialty B",
+    "description_ar": "وصف تجريبي: تخصص تجريبي ب",
+    "description_en": "Fictional description of Synthetic Specialty B",
+    "is_active": true
+  },
+  {
+    "id": "a89219ee-e255-52f9-8cde-e957e86cefbd",
+    "provider_id": "f2bff4cd-d0ba-5626-b88e-c54bb9d83a6f",
+    "code": "SYN-SPEC-C-HOSPITAL",
+    "name_ar": "تخصص تجريبي ج",
+    "name_en": "Synthetic Specialty C",
+    "description_ar": "وصف تجريبي: تخصص تجريبي ج",
+    "description_en": "Fictional description of Synthetic Specialty C",
+    "is_active": true
+  },
+  {
+    "id": "29e38fd0-9c6c-5d6a-bdad-528c9131e296",
+    "provider_id": "f2bff4cd-d0ba-5626-b88e-c54bb9d83a6f",
+    "code": "SYN-SPEC-D-HOSPITAL",
+    "name_ar": "تخصص تجريبي د",
+    "name_en": "Synthetic Specialty D",
+    "description_ar": "وصف تجريبي: تخصص تجريبي د",
+    "description_en": "Fictional description of Synthetic Specialty D",
+    "is_active": true
+  },
+  {
+    "id": "f7460499-473e-58e0-919f-484ac0caf81e",
+    "provider_id": "f2bff4cd-d0ba-5626-b88e-c54bb9d83a6f",
+    "code": "SYN-SPEC-E-HOSPITAL",
+    "name_ar": "تخصص تجريبي هـ",
+    "name_en": "Synthetic Specialty E",
+    "description_ar": "وصف تجريبي: تخصص تجريبي هـ",
+    "description_en": "Fictional description of Synthetic Specialty E",
+    "is_active": true
+  },
+  {
+    "id": "749bc4ef-ecbe-5c51-a040-3d250c009094",
+    "provider_id": "f2bff4cd-d0ba-5626-b88e-c54bb9d83a6f",
+    "code": "SYN-SPEC-F-HOSPITAL",
+    "name_ar": "تخصص تجريبي و",
+    "name_en": "Synthetic Specialty F",
+    "description_ar": "وصف تجريبي: تخصص تجريبي و",
+    "description_en": "Fictional description of Synthetic Specialty F",
+    "is_active": true
+  }
+]

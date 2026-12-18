@@ -1,0 +1,43 @@
+{
+  "id": "DS-NEW-DATASET",
+  "name": "Short description",
+  "classification": "review_required",
+  "content_kinds": {
+    "factual_provider_data": false,
+    "descriptive_possibly_copyrighted": false,
+    "personal_information": false,
+    "patient_or_clinical": false
+  },
+  "location": "working_copy",
+  "members": {
+    "prefixes": [],
+    "files": []
+  },
+  "file_count": 0,
+  "total_bytes": 0,
+  "aggregate_sha256": null,
+  "purpose": "What this dataset is for",
+  "status": "registered",
+  "provenance": {
+    "source_name": null,
+    "source_urls": [],
+    "date_collected": null,
+    "last_verified": null,
+    "verification_status": "unverified",
+    "data_owner": "Project owner"
+  },
+  "usage_restrictions": ["No use beyond retention until reviewed and approved."],
+  "approved_uses": ["retain_only"],
+  "current_uses": [],
+  "review": {
+    "status": "unreviewed",
+    "human_review_required": true,
+    "notes": null
+  },
+  "history": [
+    {
+      "date": "YYYY-MM-DD",
+      "change": "Registered."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ed05106e-946a-5445-8766-9b7552f97a28",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "branch_id": "231baeb9-678e-5ed7-bee4-8bfeea884f79",
+    "patient_id": "95117b98-ac9c-5363-a605-2eab3d1c4f44",
+    "medical_record_number": "SYN-100000",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "93050994-fb6f-521f-add5-b1f84c5e434b",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "branch_id": "231baeb9-678e-5ed7-bee4-8bfeea884f79",
+    "patient_id": "c97d5045-4fd7-5d17-a317-c2748b38a731",
+    "medical_record_number": "SYN-100001",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "d4237d78-b8cc-59c1-ad2d-dd05b3d6d1f8",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "branch_id": "231baeb9-678e-5ed7-bee4-8bfeea884f79",
+    "patient_id": "7f1c08e8-42ff-5fc3-9325-abb06ba3da65",
+    "medical_record_number": "SYN-100002",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "9fa4a624-30be-59ab-8c3d-b594afb15fd5",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "branch_id": "f1f72beb-583f-591d-9c71-a104702b8b06",
+    "patient_id": "95117b98-ac9c-5363-a605-2eab3d1c4f44",
+    "medical_record_number": "SYN-200000",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "5a195aa5-8280-54e8-892f-a2c84c87f47e",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "branch_id": "f1f72beb-583f-591d-9c71-a104702b8b06",
+    "patient_id": "c97d5045-4fd7-5d17-a317-c2748b38a731",
+    "medical_record_number": "SYN-200001",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "71e72862-0d13-5157-9521-c442d04aad5c",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "branch_id": "f1f72beb-583f-591d-9c71-a104702b8b06",
+    "patient_id": "7f1c08e8-42ff-5fc3-9325-abb06ba3da65",
+    "medical_record_number": "SYN-200002",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "cb5c4f4d-c04a-58cc-8e24-60e321d1d25f",
+    "provider_id": "de20cb6b-718c-55f0-95b2-cf5b78889b40",
+    "branch_id": "d3206542-30d2-5cd4-8efb-abb07c5a172d",
+    "patient_id": "95117b98-ac9c-5363-a605-2eab3d1c4f44",
+    "medical_record_number": "SYN-300000",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "d9e3c72c-15a0-528e-95a3-4c44659e1316",
+    "provider_id": "de20cb6b-718c-55f0-95b2-cf5b78889b40",
+    "branch_id": "d3206542-30d2-5cd4-8efb-abb07c5a172d",
+    "patient_id": "c97d5045-4fd7-5d17-a317-c2748b38a731",
+    "medical_record_number": "SYN-300001",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  },
+  {
+    "id": "14af0642-bbdc-5497-8483-35f9c154b13a",
+    "provider_id": "de20cb6b-718c-55f0-95b2-cf5b78889b40",
+    "branch_id": "d3206542-30d2-5cd4-8efb-abb07c5a172d",
+    "patient_id": "7f1c08e8-42ff-5fc3-9325-abb06ba3da65",
+    "medical_record_number": "SYN-300002",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00+00:00",
+    "updated_at": "2026-01-05T08:00:00+00:00"
+  }
+]

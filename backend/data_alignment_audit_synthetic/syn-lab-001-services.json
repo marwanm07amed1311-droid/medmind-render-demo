@@ -1,0 +1,72 @@
+[
+  {
+    "id": "52335d40-e656-5e8b-92b0-5ff7dfb19aaf",
+    "provider_id": "db891b05-817b-5d9e-ad15-d8c679756adc",
+    "code": "SYNL-SVC-01",
+    "name_ar": "خدمة تجريبية 1",
+    "name_en": "Synthetic service 1",
+    "service_type": "diagnostic",
+    "duration_minutes": 15,
+    "price": "50.00",
+    "requires_preparation": false,
+    "preparation_instructions_ar": null,
+    "preparation_instructions_en": null,
+    "is_active": true
+  },
+  {
+    "id": "1f3de7e7-3ca5-5ce3-be8e-28926ac451d3",
+    "provider_id": "db891b05-817b-5d9e-ad15-d8c679756adc",
+    "code": "SYNL-SVC-02",
+    "name_ar": "خدمة تجريبية 2",
+    "name_en": "Synthetic service 2",
+    "service_type": "diagnostic",
+    "duration_minutes": 15,
+    "price": "75.00",
+    "requires_preparation": true,
+    "preparation_instructions_ar": "تعليمات تجريبية فقط",
+    "preparation_instructions_en": "Fictional instructions for testing only",
+    "is_active": true
+  },
+  {
+    "id": "cb218a12-b888-5b47-a528-e508dafa5c94",
+    "provider_id": "db891b05-817b-5d9e-ad15-d8c679756adc",
+    "code": "SYNL-SVC-03",
+    "name_ar": "خدمة تجريبية 3",
+    "name_en": "Synthetic service 3",
+    "service_type": "diagnostic",
+    "duration_minutes": 15,
+    "price": "100.00",
+    "requires_preparation": false,
+    "preparation_instructions_ar": null,
+    "preparation_instructions_en": null,
+    "is_active": true
+  },
+  {
+    "id": "47d6654a-64e2-5b9d-801f-a83e30f11dfa",
+    "provider_id": "db891b05-817b-5d9e-ad15-d8c679756adc",
+    "code": "SYNL-SVC-04",
+    "name_ar": "خدمة تجريبية 4",
+    "name_en": "Synthetic service 4",
+    "service_type": "diagnostic",
+    "duration_minutes": 20,
+    "price": "125.00",
+    "requires_preparation": true,
+    "preparation_instructions_ar": "تعليمات تجريبية فقط",
+    "preparation_instructions_en": "Fictional instructions for testing only",
+    "is_active": true
+  },
+  {
+    "id": "df769ecd-3001-5eae-96fb-eb0646b399d7",
+    "provider_id": "db891b05-817b-5d9e-ad15-d8c679756adc",
+    "code": "SYNL-SVC-05",
+    "name_ar": "خدمة تجريبية 5",
+    "name_en": "Synthetic service 5",
+    "service_type": "diagnostic",
+    "duration_minutes": 20,
+    "price": "150.00",
+    "requires_preparation": false,
+    "preparation_instructions_ar": null,
+    "preparation_instructions_en": null,
+    "is_active": true
+  }
+]

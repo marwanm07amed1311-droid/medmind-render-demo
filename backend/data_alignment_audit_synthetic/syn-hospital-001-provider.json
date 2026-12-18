@@ -1,0 +1,17 @@
+[
+  {
+    "id": "f2bff4cd-d0ba-5626-b88e-c54bb9d83a6f",
+    "tenant_key": "syn-hospital-001",
+    "name": "Fictiva Demo Hospital",
+    "slug": "syn-hospital-001-demo",
+    "org_type": "hospital",
+    "verification_status": "verified",
+    "default_language": "ar",
+    "timezone": "Africa/Cairo",
+    "currency_code": "EGP",
+    "phone": "+2000000000200",
+    "email": "contact@syn-hospital-001.example.invalid",
+    "address": "200 Placeholder Road, Synthville",
+    "is_active": true
+  }
+]

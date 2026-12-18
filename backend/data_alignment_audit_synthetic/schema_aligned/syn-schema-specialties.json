@@ -1,0 +1,86 @@
+[
+  {
+    "id": "c4926cf9-ba6e-588b-82e8-267474b2b1c6",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "code": "SYN1-SPEC-A",
+    "name_ar": "تخصص تجريبي 1-1",
+    "name_en": "Synthetic Specialty 1-A",
+    "description_ar": "وصف تجريبي 1",
+    "description_en": "Fictional description 1",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00",
+    "updated_at": "2026-01-05T08:00:00"
+  },
+  {
+    "id": "1cbd4c3d-c573-5ea7-a611-bb7cc56c51e4",
+    "provider_id": "0bd6d4d2-d6b2-569f-93e2-a10251942c2d",
+    "code": "SYN1-SPEC-B",
+    "name_ar": "تخصص تجريبي 1-2",
+    "name_en": "Synthetic Specialty 1-B",
+    "description_ar": "وصف تجريبي 2",
+    "description_en": "Fictional description 2",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00",
+    "updated_at": "2026-01-05T08:00:00"
+  },
+  {
+    "id": "0907ded5-f981-5a40-88b0-4908dd791ada",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "code": "SYN2-SPEC-A",
+    "name_ar": "تخصص تجريبي 2-1",
+    "name_en": "Synthetic Specialty 2-A",
+    "description_ar": "وصف تجريبي 1",
+    "description_en": "Fictional description 1",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00",
+    "updated_at": "2026-01-05T08:00:00"
+  },
+  {
+    "id": "0b4f32a5-a9bc-5809-a9ca-e3f9a39b5896",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "code": "SYN2-SPEC-B",
+    "name_ar": "تخصص تجريبي 2-2",
+    "name_en": "Synthetic Specialty 2-B",
+    "description_ar": "وصف تجريبي 2",
+    "description_en": "Fictional description 2",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00",
+    "updated_at": "2026-01-05T08:00:00"
+  },
+  {
+    "id": "bb8dd299-c3f6-5ab9-b892-cb76176f73bf",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "code": "SYN2-SPEC-C",
+    "name_ar": "تخصص تجريبي 2-3",
+    "name_en": "Synthetic Specialty 2-C",
+    "description_ar": "وصف تجريبي 3",
+    "description_en": "Fictional description 3",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00",
+    "updated_at": "2026-01-05T08:00:00"
+  },
+  {
+    "id": "b0778caa-dbca-52f5-a20f-706c766b1074",
+    "provider_id": "4964f313-e49b-5c19-9926-308d0ba139f8",
+    "code": "SYN2-SPEC-D",
+    "name_ar": "تخصص تجريبي 2-4",
+    "name_en": "Synthetic Specialty 2-D",
+    "description_ar": "وصف تجريبي 4",
+    "description_en": "Fictional description 4",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00",
+    "updated_at": "2026-01-05T08:00:00"
+  },
+  {
+    "id": "2b7007dc-357e-5b4e-9dee-1bff4a086118",
+    "provider_id": "cc4a6f48-1b4c-585e-ba78-a94c4c092ece",
+    "code": "SYN4-SPEC-A",
+    "name_ar": "تخصص تجريبي 4-1",
+    "name_en": "Synthetic Specialty 4-A",
+    "description_ar": "وصف تجريبي 1",
+    "description_en": "Fictional description 1",
+    "is_active": true,
+    "created_at": "2026-01-05T08:00:00",
+    "updated_at": "2026-01-05T08:00:00"
+  }
+]

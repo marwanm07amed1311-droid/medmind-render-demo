@@ -1,0 +1,1748 @@
+{
+  "registry_version": 1,
+  "updated": "2026-11-05",
+  "principles": [
+    "Registering a dataset never moves, copies, deletes, replaces or imports it.",
+    "Real provider data is preserved with provenance, not excluded because it lacks government verification.",
+    "Retaining data is separate from making it publicly searchable or operational.",
+    "Unknown values stay null. Real providers, doctors, addresses, phones, prices and hours are never invented.",
+    "Synthetic data is entirely fictional. Real patient data is never used in routine tests.",
+    "Secrets are never treated as data. Exposure is recorded without the value."
+  ],
+  "reference_locations": [
+    {
+      "name": "Baseline ZIP",
+      "path": "C:\\Users\\ahmed elsadany\\Downloads\\Graduation-Project-release (5).zip",
+      "sha256": "ae5621ed8e1aab911e1c83a8aaa8c12c95c61332750321abacf80aa16008b033",
+      "role": "Original archive. Sensitive. Do not modify."
+    },
+    {
+      "name": "Preservation copy",
+      "path": "C:\\Users\\ahmed elsadany\\Documents\\MEDMIND_WORK\\MEDMIND_preserve_2026-11-04",
+      "manifest": "VER-01_manifest.txt",
+      "role": "Reference. Do not modify."
+    },
+    {
+      "name": "Clean baseline",
+      "path": "C:\\Users\\ahmed elsadany\\Documents\\MEDMIND_WORK\\MEDMIND_clean_2026-11-04",
+      "manifest": "VER-01_clean_copy_manifest.txt",
+      "role": "Reference. Do not modify."
+    },
+    {
+      "name": "Working copy",
+      "path": "C:\\Users\\ahmed elsadany\\Documents\\MEDMIND_WORK\\MEDMIND_working_2026-11-04",
+      "manifest": "VER-02_working_copy_manifest.txt, VER-03_working_copy_manifest.txt",
+      "role": "The only place for approved changes."
+    }
+  ],
+  "owner_decisions": [
+    {
+      "topic": "provider_visibility",
+      "date": "2026-11-04",
+      "decision": "Unverified real providers stay in the internal dataset, and stay out of public search until their source has been reviewed and their status approved. Government verification is not a universal requirement."
+    },
+    {
+      "topic": "sqlite_tests",
+      "date": "2026-11-04",
+      "decision": "Approved for strictly in-memory, isolated tests, with no SQL Server, production data or external services."
+    },
+    {
+      "topic": "existing_backups",
+      "date": "2026-11-04",
+      "decision": "Preserve all backups and database files. Patient-related content is sensitive. No restore, import or execution without a separately approved isolated procedure."
+    },
+    {
+      "topic": "synthetic_concurrency",
+      "date": "2026-11-04",
+      "decision": "Do not release, delete or permanently exclude yet. Review and classify first."
+    },
+    {
+      "topic": "geographic_data",
+      "date": "2026-11-04",
+      "decision": "Design for all of Egypt, with governorates, cities, districts, neighborhoods, and Arabic and English names and aliases. No hard-coded location lists."
+    },
+    {
+      "topic": "original_storage",
+      "date": "2026-11-04",
+      "decision": "Reuse the existing original archive, preservation copy and manifests. No redundant archive folders without a specific technical or security requirement."
+    },
+    {
+      "topic": "public_provider_information",
+      "date": "2026-11-04",
+      "decision": "Preserve useful source information internally, with provenance and usage restrictions. Distinguish factual data, copyrighted descriptive content and personal information."
+    },
+    {
+      "topic": "geographic_pilot",
+      "date": "2026-11-04",
+      "decision": "One area may be used for an initial pilot. It must not restrict the architecture."
+    },
+    {
+      "topic": "database_target",
+      "date": "2026-11-04",
+      "decision": "Require an explicit database target. Never default to MedMind_Booking_DB or another production database."
+    },
+    {
+      "topic": "omar_discussed_data_set",
+      "date": "2026-11-05",
+      "decision": "The data/source set discussed with Omar is unnecessary for the project and will not be adopted as an operational or reference data source. Do not import, integrate, operationalize or build dependencies on it. This does not exclude Omar from other project communication or responsibilities, and it does not change the existing_backups decision."
+    },
+    {
+      "topic": "provider_knowledge_base_release",
+      "date": "2026-11-05",
+      "decision": "The provider dataset in Backend/knowledge_base stays internal pending source, provenance and reuse review. The Backend image contains it and must not be distributed externally until that review is complete. Do not delete, rewrite or narrow the folder. No Qdrant access or ingestion test is authorized. This is a release restriction, not permission to change the dataset."
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DS-BACKUP-FULL",
+      "name": "Full database backup",
+      "classification": "database_backup_restricted",
+      "content_kinds": {
+        "factual_provider_data": true,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": true,
+        "patient_or_clinical": true
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "MedMind_Full.bak"
+        ]
+      },
+      "file_count": 1,
+      "total_bytes": 16896000,
+      "aggregate_sha256": "8d1732177d35c49cc0a122439ac9c6a28f99b71f9d2fbc4a37d5620fdbdf23aa",
+      "purpose": "Database backup, SQL Server backup header",
+      "status": "preserved_excluded",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Preserve. No restore, import or execution without a separately approved isolated procedure.",
+        "Treat patient-related content as sensitive. Never in routine tests."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "structural_review",
+        "human_review_required": true,
+        "notes": "Header only. Contents never opened. Whether patient rows are real is not established."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-BACKUP-UNNAMED",
+      "name": "Second database backup, named Database",
+      "classification": "database_backup_restricted",
+      "content_kinds": {
+        "factual_provider_data": true,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": true,
+        "patient_or_clinical": true
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Database"
+        ]
+      },
+      "file_count": 1,
+      "total_bytes": 16896000,
+      "aggregate_sha256": "3062e4656698bf14a1a7bdaf345c835478dd0770319c9600727458ac6eb4f0cc",
+      "purpose": "SQL Server backup header; same size as the full backup, different hash",
+      "status": "preserved_excluded",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Preserve. No restore, import or execution without a separately approved isolated procedure.",
+        "Treat patient-related content as sensitive. Never in routine tests."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "structural_review",
+        "human_review_required": true,
+        "notes": "Header only. Needs comparison under an approved procedure."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-SQL-FULL-SCRIPT",
+      "name": "Full database script",
+      "classification": "database_backup_restricted",
+      "content_kinds": {
+        "factual_provider_data": true,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": true,
+        "patient_or_clinical": true
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Database file.sql"
+        ]
+      },
+      "file_count": 1,
+      "total_bytes": 3564460,
+      "aggregate_sha256": "7497c22795eccc131c929c61f270b666ed72aed687557113aa9ebe54f99be245",
+      "purpose": "Script of 30 tables with data, including patient, appointment, lab and radiology inserts. Targets the production database name",
+      "status": "preserved_excluded",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Preserve. No restore, import or execution without a separately approved isolated procedure.",
+        "Treat patient-related content as sensitive. Never in routine tests.",
+        "Must never be run."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "automated_scan",
+        "human_review_required": true,
+        "notes": "Insert statements counted. Values not read out. Real or synthetic status not established."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-DBLATEST-ROOT",
+      "name": "Database_latest root scripts and guide",
+      "classification": "database_scripts_restricted",
+      "content_kinds": {
+        "factual_provider_data": true,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": true,
+        "patient_or_clinical": false
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Database_latest/00_baseline_check.sql",
+          "Database_latest/01_ehr_schema.sql",
+          "Database_latest/01b_rollback_ehr_schema.sql",
+          "Database_latest/02_seed_providers (2).sql",
+          "Database_latest/03_seed_staff_patients_ehr.sql",
+          "Database_latest/04_integrity_and_tenant_checks.sql",
+          "Database_latest/05_backup_restore_validation.sql",
+          "Database_latest/06_erd_export.sql",
+          "Database_latest/07_lab001_branch_booking_setup.sql",
+          "Database_latest/08_doctor_verification_status_report.sql",
+          "Database_latest/09_weekly_plan_tables.sql",
+          "Database_latest/09b_rollback_weekly_plan_tables.sql",
+          "Database_latest/GuideForDatabase.txt"
+        ]
+      },
+      "file_count": 13,
+      "total_bytes": 161834,
+      "aggregate_sha256": "00e2e9e6fc8d71f2bd61eb82e2bfddbe295cba1150e04b8d7660a77ff9ee91cf",
+      "purpose": "Schema, rollback, seed, check, backup and restore scripts, and a guide",
+      "status": "held_out",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Preserve. No restore, import or execution without a separately approved isolated procedure.",
+        "Holds a shared demo credential that must be treated as compromised."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "automated_scan",
+        "human_review_required": true,
+        "notes": "See VER-01_approval_decisions.md, section 4."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-DBLATEST-SCRATCH",
+      "name": "Database_latest scratch concurrency tooling",
+      "classification": "database_scripts_restricted",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [
+          "Database_latest/scratch_concurrency/"
+        ],
+        "files": []
+      },
+      "file_count": 14,
+      "total_bytes": 94688,
+      "aggregate_sha256": "279b8b5045d224702e8815d2648e167fff0ce5dd9cb908fd06c3fd5b7a375169",
+      "purpose": "Tooling that backs up and restores an unmasked copy to a scratch database",
+      "status": "held_out",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Preserve. No restore, import or execution without a separately approved isolated procedure."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "automated_scan",
+        "human_review_required": true,
+        "notes": "Its masking proposal says to treat audit database rows as real."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-DBLATEST-SYNTHETIC",
+      "name": "Database_latest synthetic concurrency tooling",
+      "classification": "synthetic_infrastructure",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [
+          "Database_latest/synthetic_concurrency/"
+        ],
+        "files": []
+      },
+      "file_count": 10,
+      "total_bytes": 142193,
+      "aggregate_sha256": "3503001660f18fedefefd57762a7588df2ed15e0c485f0acd6315c54397773f7",
+      "purpose": "Guarded scripts that create, seed, verify and drop a dedicated synthetic database. 2 create or drop a database",
+      "status": "classified_not_released",
+      "provenance": {
+        "source_name": "MEDMIND project",
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "fictional",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Not released, not deleted, not permanently excluded: owner decision 4. Never run without separate approval."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "automated_scan",
+        "human_review_required": true,
+        "notes": "Classified as synthetic infrastructure: 0 flagged credentials, 0 source provider or contact values, 0 phone or national-ID values, 0 non-reserved emails. 8 files hard-code this machine's name. A person should still read them."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        },
+        {
+          "date": "2026-11-04",
+          "change": "Classified under owner decision 4. Not released."
+        }
+      ]
+    },
+    {
+      "id": "DS-ALIGNMENT-SNAPSHOT",
+      "name": "data_alignment_audit snapshot",
+      "classification": "real_provider_mixed",
+      "content_kinds": {
+        "factual_provider_data": true,
+        "descriptive_possibly_copyrighted": true,
+        "personal_information": true,
+        "patient_or_clinical": false
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [
+          "Backend/data_alignment_audit/"
+        ],
+        "files": []
+      },
+      "file_count": 21,
+      "total_bytes": 62019,
+      "aggregate_sha256": "e18aec6f309c6156260446cb761790dd412bcbb95007a7cc51fc5679b82ddb66",
+      "purpose": "2026-10-13 snapshot of database and RAG for 3 tenants. A reference, not a primary source",
+      "status": "preserved_excluded",
+      "provenance": {
+        "source_name": "MEDMIND database and RAG export",
+        "source_urls": [
+          "https://www.drmahermahmoud.com",
+          "https://cleopatrahospitals.com",
+          "https://alfalaboratory.com"
+        ],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Retain as reference. Do not import or restore.",
+        "Structured phones and emails are placeholders, so they must never be published as real.",
+        "Hosts come from recorded source URLs. Ownership of those sites and their reuse terms have not been checked."
+      ],
+      "approved_uses": [
+        "retain_only",
+        "internal_reference"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "structural_review",
+        "human_review_required": true,
+        "notes": "0 patient fields. Doctor names not established as real or demo."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-UPLOADS",
+      "name": "Stored diagnostic uploads",
+      "classification": "patient_clinical_restricted",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": true
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [
+          "Backend/data/diagnostics/"
+        ],
+        "files": []
+      },
+      "file_count": 48,
+      "total_bytes": 7839609,
+      "aggregate_sha256": "f38ff158880d61a957b69d5ed2ab87362a95dbcbaa1c901d4a9a54e4b5d3af8c",
+      "purpose": "48 uploads in 3 session folders, 9 distinct files",
+      "status": "preserved_excluded",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Preserve. No restore, import or execution without a separately approved isolated procedure.",
+        "Treat patient-related content as sensitive. Never in routine tests."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "automated_scan",
+        "human_review_required": true,
+        "notes": "33 match sample or review images by hash. 15 are unexplained and were not opened."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-LANGGRAPH",
+      "name": "LangGraph checkpoint files",
+      "classification": "review_required",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [
+          "Backend/data/langgraph/"
+        ],
+        "files": []
+      },
+      "file_count": 2,
+      "total_bytes": 32768,
+      "aggregate_sha256": "e759a3201c9a7ad257b2e5e56e9c6e85e64d1c0709462b2bfeddf789c89ad1aa",
+      "purpose": "SQLite write-ahead files",
+      "status": "preserved_excluded",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Preserve. No restore, import or execution without a separately approved isolated procedure."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "unreviewed",
+        "human_review_required": true,
+        "notes": null
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-TRAINING-IMAGES",
+      "name": "Brain MRI training images and notebook",
+      "classification": "patient_clinical_restricted",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": true
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [
+          "Backend/Diagnostic Agent/training/"
+        ],
+        "files": []
+      },
+      "file_count": 7201,
+      "total_bytes": 168810349,
+      "aggregate_sha256": "1ce0deabf97372a9491922955a8bb48748db1447e9d8c91c3715b4a64cf22288",
+      "purpose": "Model training data",
+      "status": "preserved_excluded",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Preserve. No restore, import or execution without a separately approved isolated procedure.",
+        "Treat patient-related content as sensitive. Never in routine tests.",
+        "License and source not established."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "structural_review",
+        "human_review_required": true,
+        "notes": "Counted by folder. Never content-reviewed."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-REAL-SCANS",
+      "name": "Real CT and chest X-ray review images",
+      "classification": "patient_clinical_restricted",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": true
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [
+          "Backend/Diagnostic Agent/model_review/xray_smoke_samples/",
+          "Backend/Diagnostic Agent/model_review/xray_validation/"
+        ],
+        "files": [
+          "Backend/Diagnostic Agent/samples/kidney_ct/cyst_test.jpg",
+          "Backend/Diagnostic Agent/samples/kidney_ct/normal_test.jpg",
+          "Backend/Diagnostic Agent/samples/kidney_ct/stone_test.jpg",
+          "Backend/Diagnostic Agent/samples/kidney_ct/tumor_test.jpg"
+        ]
+      },
+      "file_count": 14,
+      "total_bytes": 2437656,
+      "aggregate_sha256": "560acf63598316fb5f3dd883018c3e3344123ce81f1f2585d3bd8f1cf9036017",
+      "purpose": "Model review samples",
+      "status": "preserved_excluded",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Preserve. No restore, import or execution without a separately approved isolated procedure.",
+        "Treat patient-related content as sensitive. Never in routine tests.",
+        "License and source not established."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "partial_human_view",
+        "human_review_required": true,
+        "notes": "6 images viewed. Filenames suggest a public de-identified dataset; not verified."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-INCONCLUSIVE",
+      "name": "Inconclusive sample files",
+      "classification": "review_required",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Backend/Diagnostic Agent/samples/cbc_sample.png",
+          "Backend/Diagnostic Agent/samples/cbc_real_persistence_contract.json",
+          "Backend/experiments/stt_benchmark/v0_1/audio/real_001.wav",
+          "Backend/experiments/stt_benchmark/v0_1/audio/legacy_cancel_test.wav",
+          "Backend/experiments/stt_benchmark/v0_1/metadata.csv",
+          "Backend/Diagnostic Agent/model_review/mediscan_source/covid_19.ipynb",
+          "Backend/Diagnostic Agent/model_review/mediscan_source/EfficientNetB0__Brain_Tumor_MRI_Classification_(3)-final.ipynb",
+          "Backend/Diagnostic Agent/model_review/mediscan_source/kidney_model_training.ipynb",
+          "Backend/Diagnostic Agent/model_review/mediscan_source/Xray_Pneumonia_EfficientNetB3.ipynb",
+          "Backend/Diagnostic Agent/model_review/mediscan_source/Radiology_Assistant_Documentation.pdf"
+        ]
+      },
+      "file_count": 10,
+      "total_bytes": 5998064,
+      "aggregate_sha256": "f74605f4df23a754d40450c729f4071f11d6c26ca197cb589549a8d68e4b7c40",
+      "purpose": "Sample report, voice recordings, transcripts, notebooks, and a PDF",
+      "status": "preserved_excluded",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "No use beyond retention until reviewed and approved."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "partial_human_view",
+        "human_review_required": true,
+        "notes": "A person needs to listen to the audio and view the notebook images and PDF."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-DEMO-LAB-IMAGES",
+      "name": "Vendor demo lab report images",
+      "classification": "review_required",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": true,
+        "patient_or_clinical": false
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Backend/Diagnostic Agent/samples/glycemic_sample.png",
+          "Backend/Diagnostic Agent/samples/lipid_sample.png",
+          "Backend/Diagnostic Agent/samples/liver_sample.png",
+          "Backend/Diagnostic Agent/samples/renal_sample.png"
+        ]
+      },
+      "file_count": 4,
+      "total_bytes": 907318,
+      "aggregate_sha256": "c8e0b9ca1ae9cceca186e1c88dc627f431982acdd501183f03cd1510bd603a9c",
+      "purpose": "Lab extraction samples showing printed demo names",
+      "status": "preserved_excluded",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "No use beyond retention until reviewed and approved."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "partial_human_view",
+        "human_review_required": true,
+        "notes": "Vendor sample markers seen. A demo name could still match a real person."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-REQUEST-BODIES",
+      "name": "Manual request bodies",
+      "classification": "review_required",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Backend/brain-fastlane-body.json",
+          "Backend/brain-mri-chat-body.json",
+          "Backend/brain-mri-warm-body.json",
+          "Backend/cbc-chat-body.json",
+          "Backend/chat_body.json",
+          "Backend/chat_body_ar.json",
+          "Backend/chat_body_brain_ar.json",
+          "Backend/chat_body_cbc.json",
+          "Backend/chat_body_cbc_ar.json",
+          "Backend/chat_body_cbc_followup.json",
+          "Backend/chat_body_cbc_meaning_ar.json",
+          "Backend/chat_body_chest_ar.json",
+          "Backend/chat_body_kidney_ar.json",
+          "Backend/chest-xray-fastlane-body.json",
+          "Backend/kidney-fastlane-body.json"
+        ]
+      },
+      "file_count": 15,
+      "total_bytes": 4515,
+      "aggregate_sha256": "3669373f69287b18e254a79b6d6a8b585c8e1dcbc93f67ebd669d392797d3758",
+      "purpose": "Unreferenced manual test requests with session and attachment fields",
+      "status": "preserved_excluded",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "No use beyond retention until reviewed and approved."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "structural_review",
+        "human_review_required": true,
+        "notes": null
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-SAVED-OUTPUTS",
+      "name": "Saved outputs and generated caches",
+      "classification": "generated_artifact",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [
+          "Backend/Diagnostic Agent/.cache/",
+          "Backend/evals/understanding/results/",
+          "Backend/experiments/results/"
+        ],
+        "files": [
+          "Backend/voice_latency_results_v2.csv",
+          "Backend/brain-warm-response.json",
+          "Backend/Diagnostic Agent/pathology-response.json"
+        ]
+      },
+      "file_count": 11,
+      "total_bytes": 199311,
+      "aggregate_sha256": "e6c1225f4f593317b7fe457e62466550f56d9a4036841fdcac0e3822b8410b07",
+      "purpose": "Earlier run results",
+      "status": "preserved_excluded",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Not a source of truth. Regenerate rather than reuse."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "structural_review",
+        "human_review_required": false,
+        "notes": null
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-LFS-POINTERS",
+      "name": "Model weight pointers",
+      "classification": "generated_artifact",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Backend/Diagnostic Agent/models/radiology/medmind_brain_mri_model.keras",
+          "Backend/Diagnostic Agent/models/radiology/medmind_kidney_ct_model.keras",
+          "Backend/Diagnostic Agent/model_review/mediscan_hf_space/best_brain_tumor_model.keras",
+          "Backend/Diagnostic Agent/model_review/mediscan_hf_space/Covid_19.keras",
+          "Backend/Diagnostic Agent/model_review/mediscan_hf_space/kidney_efficientnetb0_final.keras",
+          "Backend/Diagnostic Agent/model_review/mediscan_hf_space/x-ray.keras",
+          "Backend/Diagnostic Agent/model_review/mediscan_source/AI trained Models/ct_model.keras"
+        ]
+      },
+      "file_count": 7,
+      "total_bytes": 931,
+      "aggregate_sha256": "064df8c5edad47be476058117efd2b66421acf7568d9548243c7600ce091aca9",
+      "purpose": "Git LFS pointers. Real weights are not present",
+      "status": "preserved_excluded",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Not usable models."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "validated",
+        "human_review_required": false,
+        "notes": null
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-ENV-YAML",
+      "name": "Conda environment files",
+      "classification": "review_required",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "environment.yml",
+          "environment2.yml"
+        ]
+      },
+      "file_count": 2,
+      "total_bytes": 16246,
+      "aggregate_sha256": "6625d1232912b99f5e9aac94b9415299333f03026d4c883430a8dd71ff5c8997",
+      "purpose": "Environment definitions, not reviewed",
+      "status": "preserved_excluded",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "No use beyond retention until reviewed and approved."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "automated_scan",
+        "human_review_required": true,
+        "notes": "Value-free scan found no credential words."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-ORIGINAL-ENV",
+      "name": "Original Backend .env.example",
+      "classification": "credential_bearing",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "baseline_zip",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Backend/.env.example"
+        ]
+      },
+      "file_count": 1,
+      "total_bytes": 8381,
+      "aggregate_sha256": "c5718fa4c779482a175bc159d7d7f6b5ae9793d5481130dd153d246287775d22",
+      "purpose": "Baseline configuration template holding a suspected credential and a deployed endpoint",
+      "status": "preserved_excluded",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Never copy into working data, logs, Git or fixtures. Treat exposed values as compromised."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "validated",
+        "human_review_required": false,
+        "notes": "Replaced in the working copy by a placeholder template."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-KB-PROVIDER",
+      "name": "Provider Knowledge Base documents",
+      "classification": "real_provider_mixed",
+      "content_kinds": {
+        "factual_provider_data": true,
+        "descriptive_possibly_copyrighted": true,
+        "personal_information": true,
+        "patient_or_clinical": false
+      },
+      "location": "working_copy",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Backend/knowledge_base/clinic-001/clinic_info/about_clinic.md",
+          "Backend/knowledge_base/clinic-001/clinic_info/patient_information.md",
+          "Backend/knowledge_base/clinic-001/services/dermatology_services.md",
+          "Backend/knowledge_base/hospital-001/catalog/hospital_catalog.md",
+          "Backend/knowledge_base/hospital-001/hospital_info/about_hospital.md",
+          "Backend/knowledge_base/hospital-001/policies/patient_rights.md",
+          "Backend/knowledge_base/lab-001/catalog/lab_catalog.md",
+          "Backend/knowledge_base/lab-001/home_sampling/home_visit_request.md",
+          "Backend/knowledge_base/lab-001/lab_info/about_lab.md",
+          "Backend/knowledge_base/lab-001/test_instructions/pre_testing_precautions.md"
+        ]
+      },
+      "file_count": 10,
+      "total_bytes": 28118,
+      "aggregate_sha256": "8166a219935ce6a86a4137fe908d9ce58ecdd1eb4053ad296f1b6f15606edbca",
+      "purpose": "Descriptive provider content used as a RAG source",
+      "status": "retained_working",
+      "provenance": {
+        "source_name": "Public websites, as recorded per file",
+        "source_urls": [
+          "https://www.drmahermahmoud.com",
+          "https://cleopatrahospitals.com",
+          "https://alfalaboratory.com"
+        ],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "source_recorded",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Internal only until source review and approval. No public search.",
+        "Descriptive text may be copyrighted: reuse needs review.",
+        "Contains doctor names: personal information.",
+        "lab_catalog.md repeats prices that belong in the operational database.",
+        "Hosts come from recorded source URLs. Ownership of those sites and their reuse terms have not been checked."
+      ],
+      "approved_uses": [
+        "retain_only",
+        "internal_reference"
+      ],
+      "current_uses": [
+        "rag_source"
+      ],
+      "review": {
+        "status": "structural_review",
+        "human_review_required": true,
+        "notes": "7 of these 10 record a source URL. RAG use exists in code but is not an owner approval."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-KB-MEDICAL-EDUCATION",
+      "name": "Medical education documents",
+      "classification": "medical_education_content",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": true,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "working_copy",
+      "members": {
+        "prefixes": [
+          "Backend/knowledge_base/lab-001/medical_education/"
+        ],
+        "files": []
+      },
+      "file_count": 7,
+      "total_bytes": 13460,
+      "aggregate_sha256": "608bf5a80bfea51462ed76fe33b4d620033b3b87a15d3f116fae461adc146c5f",
+      "purpose": "General health content read by the medical education agent",
+      "status": "retained_working",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "No source recorded. Needs clinical and source review before public use."
+      ],
+      "approved_uses": [
+        "retain_only",
+        "internal_reference"
+      ],
+      "current_uses": [
+        "rag_source"
+      ],
+      "review": {
+        "status": "structural_review",
+        "human_review_required": true,
+        "notes": "Stored under one tenant, though not provider data."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-PLANNER-DATA",
+      "name": "Planner training and evaluation data",
+      "classification": "synthetic_test_data",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "working_copy",
+      "members": {
+        "prefixes": [
+          "Backend/data/planner/"
+        ],
+        "files": []
+      },
+      "file_count": 9,
+      "total_bytes": 6674429,
+      "aggregate_sha256": "ba9ec0f02d270c66f87ebdac3f6f5e18ccdb830aa9a05543ae4a3c2b8e46c8ce",
+      "purpose": "Planner model datasets",
+      "status": "retained_working",
+      "provenance": {
+        "source_name": "Project scripts and generated data",
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "fictional",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Free text was pattern-scanned, not read line by line."
+      ],
+      "approved_uses": [
+        "retain_only",
+        "test_reference"
+      ],
+      "current_uses": [
+        "test_reference"
+      ],
+      "review": {
+        "status": "automated_scan",
+        "human_review_required": true,
+        "notes": "Generation prompt forbids real personal information."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-EVAL-CASES",
+      "name": "Evaluation cases",
+      "classification": "review_required",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "working_copy",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Backend/evals/understanding/cases.jsonl",
+          "Backend/tests/data/rag_evaluation_cases.jsonl"
+        ]
+      },
+      "file_count": 2,
+      "total_bytes": 11766,
+      "aggregate_sha256": "e3922c97085b122d15f7ceb27072c3b40aa257dcf1e02809aef850a504be0068",
+      "purpose": "Understanding and RAG evaluation inputs",
+      "status": "retained_working",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "No use beyond retention until reviewed and approved."
+      ],
+      "approved_uses": [
+        "retain_only",
+        "test_reference"
+      ],
+      "current_uses": [
+        "test_reference"
+      ],
+      "review": {
+        "status": "automated_scan",
+        "human_review_required": true,
+        "notes": "Pattern scan only."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-SYNTHETIC-JSON",
+      "name": "Synthetic data_alignment dataset",
+      "classification": "synthetic_test_data",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "working_copy",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Backend/data_alignment_audit_synthetic/syn-clinic-001-branches.json",
+          "Backend/data_alignment_audit_synthetic/syn-clinic-001-doctors.json",
+          "Backend/data_alignment_audit_synthetic/syn-clinic-001-provider.json",
+          "Backend/data_alignment_audit_synthetic/syn-clinic-001-rag.json",
+          "Backend/data_alignment_audit_synthetic/syn-clinic-001-services.json",
+          "Backend/data_alignment_audit_synthetic/syn-clinic-001-specialties.json",
+          "Backend/data_alignment_audit_synthetic/syn-clinic-001-working_hours.json",
+          "Backend/data_alignment_audit_synthetic/syn-hospital-001-branches.json",
+          "Backend/data_alignment_audit_synthetic/syn-hospital-001-doctors.json",
+          "Backend/data_alignment_audit_synthetic/syn-hospital-001-provider.json",
+          "Backend/data_alignment_audit_synthetic/syn-hospital-001-rag.json",
+          "Backend/data_alignment_audit_synthetic/syn-hospital-001-services.json",
+          "Backend/data_alignment_audit_synthetic/syn-hospital-001-specialties.json",
+          "Backend/data_alignment_audit_synthetic/syn-hospital-001-working_hours.json",
+          "Backend/data_alignment_audit_synthetic/syn-lab-001-branches.json",
+          "Backend/data_alignment_audit_synthetic/syn-lab-001-doctors.json",
+          "Backend/data_alignment_audit_synthetic/syn-lab-001-provider.json",
+          "Backend/data_alignment_audit_synthetic/syn-lab-001-rag.json",
+          "Backend/data_alignment_audit_synthetic/syn-lab-001-services.json",
+          "Backend/data_alignment_audit_synthetic/syn-lab-001-specialties.json",
+          "Backend/data_alignment_audit_synthetic/syn-lab-001-working_hours.json"
+        ]
+      },
+      "file_count": 21,
+      "total_bytes": 35373,
+      "aggregate_sha256": "68b0fc78c1792df606b457040369d58290abb5b1cfe699314fd8f5b1f5c44693",
+      "purpose": "Set C: fictional provider, branch, doctor, service, specialty, hours and RAG rows",
+      "status": "retained_working",
+      "provenance": {
+        "source_name": "generate_synthetic.py",
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "fictional",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Tests only. Must never enter an operational database."
+      ],
+      "approved_uses": [
+        "test_fixture"
+      ],
+      "current_uses": [
+        "test_fixture"
+      ],
+      "review": {
+        "status": "validated",
+        "human_review_required": false,
+        "notes": "28 of 28 checks passed in VER-02."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-SYNTHETIC-SCHEMA",
+      "name": "Synthetic schema-aligned dataset",
+      "classification": "synthetic_test_data",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "working_copy",
+      "members": {
+        "prefixes": [
+          "Backend/data_alignment_audit_synthetic/schema_aligned/"
+        ],
+        "files": []
+      },
+      "file_count": 20,
+      "total_bytes": 164019,
+      "aggregate_sha256": "deb4e34e1cb7e29bc3086e03c840ee1d28ba356e31cd71d86fcdafa29beb571f",
+      "purpose": "Set C extension: fictional providers, branches, departments, doctors, services, hours, slots, patients and appointments, following the ORM models",
+      "status": "retained_working",
+      "provenance": {
+        "source_name": "generate_synthetic.py --schema-aligned, seed 20261104",
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": "2026-11-04",
+        "verification_status": "fictional",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Tests only. Must never enter an operational database.",
+        "Generated. Do not edit by hand, and do not mix with real provider data.",
+        "Approved only for automated tests and test fixtures. It is not real provider data, not operational data, and not an approved Knowledge Base source."
+      ],
+      "approved_uses": [
+        "test_fixture"
+      ],
+      "current_uses": [
+        "test_fixture"
+      ],
+      "review": {
+        "status": "validated",
+        "human_review_required": false,
+        "notes": "Validated offline in VER-03 Phase 3 against the ORM definitions. Never loaded into SQL Server, so the live schema is not verified."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 3. Generated, with no source data read."
+        },
+        {
+          "date": "2026-11-04",
+          "change": "Project owner approved test_fixture as the only use at VER-03 Phase 3 closure. Dataset files unchanged."
+        }
+      ]
+    },
+    {
+      "id": "DS-SYNTHETIC-TOOLS",
+      "name": "Synthetic generators and helpers",
+      "classification": "synthetic_infrastructure",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "working_copy",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Backend/data_alignment_audit_synthetic/generate_synthetic.py",
+          "Backend/data_alignment_audit_synthetic/validate_synthetic.py",
+          "Backend/tests/synthetic_fixture.py",
+          "Backend/tests/synthetic_db_guard.py",
+          "Backend/tools/generate_synthetic_sql.py"
+        ]
+      },
+      "file_count": 5,
+      "total_bytes": 132482,
+      "aggregate_sha256": "12d4543fe8be63edb13f1f62db91f0b0bcf44d19eeb053f8e7e86ebe9ceda54e",
+      "purpose": "Sets A and C: generators, fixture and guarded target checks",
+      "status": "retained_working",
+      "provenance": {
+        "source_name": "MEDMIND project",
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "fictional",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "generate_synthetic_sql.py --write and any database use need separate approval."
+      ],
+      "approved_uses": [
+        "test_fixture"
+      ],
+      "current_uses": [
+        "test_fixture"
+      ],
+      "review": {
+        "status": "automated_scan",
+        "human_review_required": false,
+        "notes": null
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        },
+        {
+          "date": "2026-11-04",
+          "change": "VER-03 Phase 3: generate_synthetic.py and validate_synthetic.py extended for the schema-aligned dataset. Count, size and hash updated."
+        }
+      ]
+    },
+    {
+      "id": "DS-SQLITE-HELPER",
+      "name": "In-memory SQLite test helper",
+      "classification": "synthetic_infrastructure",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "working_copy",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Backend/tests/weekly_sqlite.py"
+        ]
+      },
+      "file_count": 1,
+      "total_bytes": 5997,
+      "aggregate_sha256": "3afb5ef9a6745983f936f8a4574449f0049b9a3d516b6f018627c8e10643064c",
+      "purpose": "Set B: private in-memory database for service tests",
+      "status": "retained_working",
+      "provenance": {
+        "source_name": "MEDMIND project",
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "fictional",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Strictly in-memory and isolated: owner decision 2. No SQL Server, production data or external services."
+      ],
+      "approved_uses": [
+        "in_memory_test_fixture"
+      ],
+      "current_uses": [
+        "in_memory_test_fixture"
+      ],
+      "review": {
+        "status": "validated",
+        "human_review_required": false,
+        "notes": null
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-CONTRACT-SAMPLES",
+      "name": "Radiology contract samples",
+      "classification": "synthetic_test_data",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "working_copy",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Backend/Diagnostic Agent/samples/brain_mri/brain_mri_real_persistence_contract.json",
+          "Backend/Diagnostic Agent/samples/chest_xray/chest_xray_real_persistence_contract.json",
+          "Backend/Diagnostic Agent/samples/kidney_ct/kidney_real_persistence_contract.json"
+        ]
+      },
+      "file_count": 3,
+      "total_bytes": 2173,
+      "aggregate_sha256": "c7157855d904baa8cd1dfe549a0847fa98e66e9409df99e67649b72ce6d6e68a",
+      "purpose": "Test-run model output, with no patient fields",
+      "status": "retained_working",
+      "provenance": {
+        "source_name": "Test-run model output",
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "not_applicable",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Output of test runs only. Not clinical records."
+      ],
+      "approved_uses": [
+        "retain_only",
+        "test_reference"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "automated_scan",
+        "human_review_required": false,
+        "notes": null
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    },
+    {
+      "id": "DS-CONFIG-TEMPLATES",
+      "name": "Placeholder configuration templates",
+      "classification": "configuration_template",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "working_copy",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Backend/.env.example",
+          "Backend/mcp_server/.env.example"
+        ]
+      },
+      "file_count": 2,
+      "total_bytes": 6347,
+      "aggregate_sha256": "fc505b240a6cfb91f2d63c5a153318f2ee98e15c2f6d702b59727e724a7c2df6",
+      "purpose": "Variable names and safe placeholders",
+      "status": "retained_working",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "not_applicable",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "No working values, ever."
+      ],
+      "approved_uses": [
+        "retain_only",
+        "test_reference"
+      ],
+      "current_uses": [
+        "test_reference"
+      ],
+      "review": {
+        "status": "validated",
+        "human_review_required": false,
+        "notes": null
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        },
+        {
+          "date": "2026-11-04",
+          "change": "SEC-01: BOOKING_SERVICE_AUTH_MODE and MCP_AUTH_MODE in Backend/.env.example set to enforce. Size and hash updated."
+        },
+        {
+          "date": "2026-11-04",
+          "change": "SEC-01 closure: MCP_AUTH_MODE and token placeholders added to Backend/mcp_server/.env.example, with no real value. Size and hash updated."
+        },
+        {
+          "date": "2026-11-05",
+          "change": "API-01: empty CORS_ALLOWED_ORIGINS added to Backend/.env.example. Size and hash updated."
+        },
+        {
+          "date": "2026-11-05",
+          "change": "SEC-02: comments added to Backend/.env.example explaining the n8n and PostgreSQL placeholders, with no real value. Size and hash updated."
+        }
+      ]
+    },
+    {
+      "id": "DS-OVERLAP-REFERENCES",
+      "name": "Retained code sharing provider or person values",
+      "classification": "review_required",
+      "content_kinds": {
+        "factual_provider_data": true,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": true,
+        "patient_or_clinical": false
+      },
+      "location": "working_copy",
+      "members": {
+        "prefixes": [],
+        "files": [
+          "Backend/scripts/migrate_clinic001_to_dr_maher.py",
+          "Backend/scripts/test_booking_regressions.ps1",
+          "Backend/tests/test_appointment_read_alias.py",
+          "Backend/tests/test_booking_service_auth.py",
+          "Backend/tests/test_mcp_service_auth.py"
+        ]
+      },
+      "file_count": 5,
+      "total_bytes": 86386,
+      "aggregate_sha256": "8b414dd274c6378ef496eeb2a386f80de1b3a0671916fc76231fc36af01250e8",
+      "purpose": "Scripts and tests that repeat values from the snapshot",
+      "status": "retained_working",
+      "provenance": {
+        "source_name": null,
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "unverified",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Scripts must not be run. Their provider-specific values need review."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "automated_scan",
+        "human_review_required": true,
+        "notes": "The 3 tests share one patterned phone value. test_whatsapp_formatter.py no longer matches after Phase 2."
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        },
+        {
+          "date": "2026-11-04",
+          "change": "SEC-01: 3 listed test files updated for enforce-by-default authentication, with no snapshot value added. Size and hash updated."
+        }
+      ]
+    },
+    {
+      "id": "DS-DEFERRED-AI",
+      "name": "Deferred AI-disabled change set",
+      "classification": "deferred_change_set",
+      "content_kinds": {
+        "factual_provider_data": false,
+        "descriptive_possibly_copyrighted": false,
+        "personal_information": false,
+        "patient_or_clinical": false
+      },
+      "location": "work_area",
+      "members": {
+        "prefixes": [
+          "VER-01_deferred_ai_disabled/"
+        ],
+        "files": []
+      },
+      "file_count": 6,
+      "total_bytes": 39106,
+      "aggregate_sha256": "f100dd7bcd2da16c5bede5490f2c0ed652cf01108174e86ae85fe966eb3a7932",
+      "purpose": "Held for a separate approval and validation cycle",
+      "status": "deferred",
+      "provenance": {
+        "source_name": "October 31 implementation",
+        "source_urls": [],
+        "date_collected": null,
+        "last_verified": null,
+        "verification_status": "not_applicable",
+        "data_owner": "Project owner"
+      },
+      "usage_restrictions": [
+        "Not part of the working copy. Not validated."
+      ],
+      "approved_uses": [
+        "retain_only"
+      ],
+      "current_uses": [],
+      "review": {
+        "status": "structural_review",
+        "human_review_required": true,
+        "notes": null
+      },
+      "history": [
+        {
+          "date": "2026-11-04",
+          "change": "Registered in VER-03 Phase 1. Nothing moved, copied, deleted or imported."
+        }
+      ]
+    }
+  ]
+}
